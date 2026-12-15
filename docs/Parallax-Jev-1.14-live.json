@@ -1,0 +1,346 @@
+{
+  "browser": "Google Chrome 159.0.8154.59 (headless, Playwright)",
+  "glyphs": 1459,
+  "requests": 2,
+  "training": {
+    "weights": [
+      0.3586767010591476,
+      0.12872123884020625,
+      0.10114516835941466,
+      0.15503573731961479,
+      0.2564211544216166
+    ],
+    "changed": 1193,
+    "fit": 9
+  },
+  "timing": [
+    {
+      "number": 1,
+      "ms": 557
+    },
+    {
+      "number": 2,
+      "ms": 870
+    }
+  ],
+  "maps": [
+    {
+      "width": 1536,
+      "height": 1152,
+      "count": 1459
+    },
+    {
+      "width": 1536,
+      "height": 1152,
+      "count": 1459
+    },
+    {
+      "width": 1536,
+      "height": 1152,
+      "count": 1459
+    }
+  ],
+  "presence": 0.83,
+  "winner": {
+    "id": 949,
+    "x": 1175,
+    "y": 598,
+    "w": 23,
+    "h": 31,
+    "rank": 2
+  },
+  "votes": [
+    {
+      "glyph": {
+        "id": 949,
+        "x": 1175,
+        "y": 598,
+        "w": 23,
+        "h": 31,
+        "rank": 2
+      },
+      "confidence": 0.76,
+      "clear": true,
+      "box": {
+        "x": 460.79999999999995,
+        "y": 887.04,
+        "w": 46.08000000000004,
+        "h": 69.11999999999993
+      },
+      "hits": [
+        {
+          "id": 949,
+          "iou": 0.5378039777401263
+        }
+      ]
+    },
+    {
+      "glyph": {
+        "id": 949,
+        "x": 1175,
+        "y": 598,
+        "w": 23,
+        "h": 31,
+        "rank": 2
+      },
+      "confidence": 0.68,
+      "clear": true,
+      "box": {
+        "x": 1459.1999999999998,
+        "y": 126.72,
+        "w": 46.08000000000004,
+        "h": 103.68
+      },
+      "hits": [
+        {
+          "id": 949,
+          "iou": 0.5053431345658179
+        }
+      ]
+    },
+    {
+      "glyph": {
+        "id": 949,
+        "x": 1175,
+        "y": 598,
+        "w": 23,
+        "h": 31,
+        "rank": 2
+      },
+      "confidence": 0.67,
+      "clear": true,
+      "box": {
+        "x": 1029.1200000000001,
+        "y": 771.84,
+        "w": 107.51999999999992,
+        "h": 103.67999999999996
+      },
+      "hits": [
+        {
+          "id": 949,
+          "iou": 0.5532621444264837
+        },
+        {
+          "id": 346,
+          "iou": 0.0022418208242909895
+        }
+      ]
+    }
+  ],
+  "pool": 6,
+  "clickToDialogMs": 21724,
+  "postRunValidation": {
+    "roundedCenter": [
+      1187,
+      614
+    ],
+    "dimensions": [
+      23,
+      31
+    ],
+    "matchesSuppliedGroundTruth": true,
+    "exhaustiveOverlapCheck": [
+      949,
+      949,
+      949
+    ]
+  },
+  "api": [
+    {
+      "n": 1,
+      "model": "jev-1.14.0",
+      "questions": [
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice",
+        "choice"
+      ],
+      "assets": 12,
+      "start": "2026-12-15T09:50:52.717Z",
+      "ms": 542,
+      "http": 200,
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "pair0": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.8,
+            "probabilities": {
+              "left": 0.1,
+              "right": 0.9
+            }
+          },
+          "pair1": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.28,
+            "probabilities": {
+              "left": 0.36,
+              "right": 0.64
+            }
+          },
+          "pair2": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.92,
+            "probabilities": {
+              "left": 0.04,
+              "right": 0.96
+            }
+          },
+          "pair3": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.44,
+            "probabilities": {
+              "left": 0.28,
+              "right": 0.72
+            }
+          },
+          "pair4": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.8,
+            "probabilities": {
+              "left": 0.1,
+              "right": 0.9
+            }
+          },
+          "pair5": {
+            "type": "choice",
+            "choice": "left",
+            "confidence": 0.6,
+            "probabilities": {
+              "left": 0.8,
+              "right": 0.2
+            }
+          },
+          "pair6": {
+            "type": "choice",
+            "choice": "left",
+            "confidence": 0.76,
+            "probabilities": {
+              "left": 0.88,
+              "right": 0.12
+            }
+          },
+          "pair7": {
+            "type": "choice",
+            "choice": "left",
+            "confidence": 0.5,
+            "probabilities": {
+              "left": 0.75,
+              "right": 0.25
+            }
+          },
+          "pair8": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.82,
+            "probabilities": {
+              "left": 0.09,
+              "right": 0.91
+            }
+          },
+          "pair9": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.24,
+            "probabilities": {
+              "left": 0.38,
+              "right": 0.62
+            }
+          },
+          "pair10": {
+            "type": "choice",
+            "choice": "right",
+            "confidence": 0.16,
+            "probabilities": {
+              "left": 0.42,
+              "right": 0.58
+            }
+          },
+          "pair11": {
+            "type": "choice",
+            "choice": "left",
+            "confidence": 0.34,
+            "probabilities": {
+              "left": 0.67,
+              "right": 0.33
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 6963,
+          "output_tokens": 353
+        }
+      }
+    },
+    {
+      "n": 2,
+      "model": "jev-1.14.0",
+      "questions": [
+        "box",
+        "box",
+        "box",
+        "noul"
+      ],
+      "assets": 4,
+      "start": "2026-12-15T09:51:04.614Z",
+      "ms": 834,
+      "http": 200,
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "atlas1": {
+            "type": "box",
+            "box": {
+              "top": 0.77,
+              "bottom": 0.83,
+              "left": 0.3,
+              "right": 0.33
+            },
+            "confidence": 0.76
+          },
+          "atlas2": {
+            "type": "box",
+            "box": {
+              "top": 0.11,
+              "bottom": 0.2,
+              "left": 0.95,
+              "right": 0.98
+            },
+            "confidence": 0.68
+          },
+          "atlas3": {
+            "type": "box",
+            "box": {
+              "top": 0.67,
+              "bottom": 0.76,
+              "left": 0.67,
+              "right": 0.74
+            },
+            "confidence": 0.67
+          },
+          "present": {
+            "type": "noul",
+            "noul": 0.83
+          }
+        },
+        "usage": {
+          "input_tokens": 15529,
+          "output_tokens": 74
+        }
+      }
+    }
+  ]
+}
