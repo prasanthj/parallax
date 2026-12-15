@@ -2,7 +2,10 @@
 
 Find the TypeSafe logo among 1,459 glyphs with Jev 1.14. The entire app lives in [parallax.html](parallax.html).
 
-[Watch the 66-second walkthrough](docs/Parallax.mp4) · 1080p · Narration and optional English captions
+| [Narrated explainer · 1:06](docs/Parallax.mp4?raw=true) | [Live Jev 1.14 search · 0:34](docs/Parallax-Jev-1.14-live.mp4?raw=true) |
+| --- | --- |
+| [![Can you find the TypeSafe logo among 1,459 glyphs?](docs/Parallax-explainer.webp)](docs/Parallax.mp4?raw=true) | [![Three curved trails converge on the same glyph in the live search.](docs/Parallax-live.webp)](docs/Parallax-Jev-1.14-live.mp4?raw=true) |
+| An offline example shows how Parallax learns from comparisons and traces a manually selected glyph. English captions available. | Jev found the logo in two requests. All three views agreed on the same glyph. Silent recording · [API responses and timings](docs/Parallax-Jev-1.14-live.json) |
 
 ## Run offline
 
@@ -47,4 +50,4 @@ The R-tree groups nearby glyph rectangles so Parallax can quickly find the ones 
 
 Parallax accepts a match only when all three boxes clearly select the same glyph, each box has at least 50% confidence, and the presence score reaches 65%. If the views disagree, you can review the candidates and request a closer look.
 
-The first live search batches **16 questions into two requests**. The tab reuses the learned weights, so each later search or optional refinement takes one more request. The walkthrough shows an offline example with local comparisons and a manually selected match.
+The first live search batches **16 questions into two requests**. The tab reuses the learned weights, so each later search or optional refinement takes one more request.
